@@ -11,19 +11,19 @@ In this article, you'll find documentation on how to sign up, log in, or create 
 
 ## Sign-up
 
-![Rallly Screenshot Sign-up](images/rallly_sign-up.png)
+![Rallly Screenshot Sign-up](/assets/images/it-tools/rallly_sign-up.png)
 
 Even during your first sign-in, you don't have to click on `Sign-up`. You can click on `Continue with id.scout.ch`.
 
-![Rallly Screenshot Login with MiData](images/rallly_midata.png)
+![Rallly Screenshot Login with MiData](/assets/images/it-tools/rallly_midata.png)
 
 Then you'll be forwarded to MiData (`db.scout.ch`). Please authenticate your login request, and then you are ready to start creating your first poll.
 
-![Rallly Screenshot Authorize with MiData](images/rallly_midata.png)
+![Rallly Screenshot Authorize with MiData](/assets/images/it-tools/rallly_auth-midata.png)
 
 Please authorize the login/registration.
 
-![Rallly Screenshot Success with MiData](images/rallly_success.png)
+![Rallly Screenshot Success with MiData](/assets/images/it-tools/rallly_success.png)
 
 Congrats! You are successfully logged in to your account.
 
@@ -32,7 +32,7 @@ Congrats! You are successfully logged in to your account.
 ## Add a new poll
 
 To add a new poll within Rallly, you need to be logged in on `rallly.scout.ch`.
-![Rallly Screenshot Create a new poll](images/rallly_create.png)
+![Rallly Screenshot Create a new poll](/assets/images/it-tools/rallly_create.png)
 
 Click on the highlighted field to create a new poll.
 
