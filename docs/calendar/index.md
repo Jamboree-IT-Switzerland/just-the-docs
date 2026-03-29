@@ -12,13 +12,13 @@ Here you will find all instructions related to the Shared Unit Calendar for the 
 
 Subscribe to the calendar in your preferred app – all events will be automatically synchronized.
 
-- [Deutsch](subscribe-de.md)
-- [Français](subscribe-fr.md)
-- [Italiano](subscribe-it.md)
+- [Deutsch](subscribe-de.html)
+- [Français](subscribe-fr.html)
+- [Italiano](subscribe-it.html)
 
 ## Manage Calendar
 
-- [Create calendar and generate ICS link (Outlook)](create.md)
+- [Create calendar and generate ICS link (Outlook)](create.html)
 
 ## Support
 
