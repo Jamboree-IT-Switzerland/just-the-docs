@@ -83,3 +83,6 @@ callouts:
   highlight:
     title: Highlight
     color: green
+  note:
+    title: Note
+    color: purple
