@@ -19,6 +19,8 @@ It applies to all **CMT, IST, US, and UL members**.
   - **CMT / IST:** `firstname.lastname@jamboree.ch`  
   - **US / UL:** `firstname.lastname@unit.jamboree.ch`
 
+
+
 ---
 
 ## 2. Sign In
@@ -55,6 +57,9 @@ Follow the on-screen instructions and install the **Microsoft Authenticator App*
 ---
 
 ## 5. Adding Signature
+{: .note }
+Note: For IST, this step is not required, since IST does not have licensed email addresses. IST only needs access for expense entry.
+
 Please configure your own **signature** using our signature generator here: [Open Jamboree Signature Tool](https://jamboree-it-switzerland.github.io/signaturTool/){: .btn target="_blank" rel="noopener noreferrer"}
 
 After generating the signature, you can copy & paste the content to [outlook.office.com](https://outlook.office.com) and to your local e-mail application.
