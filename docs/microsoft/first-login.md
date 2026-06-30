@@ -59,7 +59,7 @@ Follow the on-screen instructions and install the **Microsoft Authenticator App*
 ## 5. Adding Signature
 
 {: .note }
-Note: For IST, this step is not required, since IST does not have licensed email addresses. IST only needs access for expense entry.
+For IST, this step is not required, since IST does not have licensed email addresses. IST only needs access for expense entry.
 
 Please configure your own **signature** using our signature generator here: [Open Jamboree Signature Tool](https://jamboree-it-switzerland.github.io/signaturTool/){: .btn target="_blank" rel="noopener noreferrer"}
 
