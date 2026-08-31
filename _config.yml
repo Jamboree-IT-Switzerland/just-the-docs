@@ -86,3 +86,6 @@ callouts:
   note:
     title: Note
     color: purple
+  danger:
+    title: Danger
+    color: red
