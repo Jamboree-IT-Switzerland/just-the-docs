@@ -1,4 +1,5 @@
 ---
+last_modified_date: 2025-09-13
 title: Vaultwarden - Password Manager
 parent: IT Tools
 layout: default

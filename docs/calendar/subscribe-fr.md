@@ -1,4 +1,5 @@
 ---
+last_modified_date: 2026-03-29
 title: FR - S'abonner
 parent: Calendar
 layout: default

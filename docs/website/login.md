@@ -1,4 +1,5 @@
 ---
+last_modified_date: 2026-08-31
 title: How do I log in to jamboree.ch?
 layout: default
 parent: Website

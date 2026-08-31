@@ -4,3 +4,27 @@
 a:visited {
   color: #142f10;
 }
+
+// Footer etwas ansprechender gestalten
+.site-footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 2px solid $sidebar-color;
+  color: #595959;
+}
+
+.site-footer a {
+  color: $link-color;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+#edit-this-page::before {
+  content: "\2022";
+  margin-right: 0.4em;
+  color: $sidebar-color;
+}

@@ -1,4 +1,5 @@
 ---
+last_modified_date: 2026-05-20
 title: Shared Mailbox
 parent: Microsoft
 nav_order: 10
