@@ -21,6 +21,8 @@ Without one of these accounts, access to the platform is not possible.
 
 2. Do **not** enter a username or password. Instead, click **Sign in with Microsoft**
 
+   ![Sign in with Microsoft](/assets/images/web/login.png)
+
 3. You will be redirected to the Microsoft login page.  
    Sign in using your Jamboree account credentials.
 
